@@ -1,0 +1,1057 @@
+/*Modelo de caja general y estilos base del documento */
+/* NAV GENERICO (copiar y pegar en estils_globals.css)*/
+
+/* Contenedor principal de navegacion en fila */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Enlaces del menu de navegacion */
+nav a {
+  display: inline-block;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  color: #fff7ff;
+  font-family: 'Manrope', Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+/* Estado al pasar el raton o seleccionar el enlace */
+nav a:hover,
+nav a:focus {
+  color: #ffb347;
+  border-bottom-color: #ff4fd8;
+}
+
+/* Enlace de la pagina activa */
+nav a.active,
+nav a.actiu {
+  color: #ffb347;
+  border-bottom-color: #ff4fd8;
+}
+
+/* Incluye padding y border dentro del width y height de cada elemento */
+* {
+  box-sizing: border-box;
+}
+
+/* Fondo oscuro y tipografia principal en todo el documento */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #10091f;
+  color: #fff7ff;
+  font-family: 'Manrope', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+/* Mantiene el fondo oscuro en las secciones principales */
+main,
+section,
+article,
+.introducciontransport,
+.transportes,
+.seccionmapa,
+.consejotransport,
+.contenedor2transport,
+.contenedor3transport,
+.contenedor5transport,
+.contenedor6transport,
+.contenedor7transport {
+  background-color: #10091f;
+  color: #fff7ff;
+}
+
+/* Estilos de enlaces y estados interactivos (:hover y :focus) */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  color: #ffb347;
+}
+
+/* Evita desbordamientos en imagenes, iframes y videos */
+img,
+iframe,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+/* Contenedor centrado con ancho maximo y margenes laterales */
+.contenidor {
+  width: 90%;
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Barra superior y cabecera con navegacion*/ */
+
+/* Franja superior con color de acento */
+.barra-avis {
+  background-color: #ff4fd8;
+  color: #16091f;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.barra-avis-interior {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.punt-actiu {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #16091f;
+}
+
+/* Cabecera principal compartida */
+.capcalera-principal,
+.encabezado-principal,
+header,
+.cabecera {
+  position: relative;
+  z-index: 20;
+  background-color: #10091f;
+  border-bottom: 1px solid rgba(255, 247, 255, 0.17);
+}
+
+.encabezado-principal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 18px;
+  padding-bottom: 18px;
+  padding-left: 5%;
+  padding-right: 5%;
+}
+
+.capcalera-interior,
+.contenedor1transport {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 90%;
+  max-width: 1240px;
+  min-height: 82px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+/* Logotipo y marca del sitio */
+.marca-lloc,
+.logotipo,
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #fff7ff;
+}
+
+.logotipo span {
+  color: #ff4fd8;
+}
+
+.marca-sigla {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px 4px 12px 4px;
+  background-color: #ff4fd8;
+  color: #16091f;
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.marca-text {
+  display: flex;
+  flex-direction: column;
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  line-height: 1.25;
+}
+
+.marca-text small {
+  margin-top: 3px;
+  color: #c1a9d0;
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+}
+
+/* Menu de navegacion en fila con Flexbox */
+.menu-principal ul,
+.main-nav,
+.menu,
+header nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu-principal a,
+.main-nav a,
+.menu a,
+header nav a {
+  display: inline-block;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  color: #fff7ff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  border-bottom: 2px solid transparent;
+}
+
+.menu-principal a:hover,
+.menu-principal a.actiu,
+.main-nav a:hover,
+.main-nav a.active,
+.menu a:hover,
+header nav a:hover {
+  color: #ffb347;
+  border-bottom-color: #ff4fd8;
+}
+
+/* Portada (Hero), tarjetas y video de la HOME*/
+
+/* Seccion principal centrada con Flexbox */
+.hero-ciutat {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 500px;
+  padding-top: 72px;
+  padding-bottom: 72px;
+  padding-left: 24px;
+  padding-right: 24px;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(255, 247, 255, 0.17);
+  background-color: #1a1030;
+}
+
+.hero-imatge-fons {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.25;
+  z-index: 1;
+}
+
+/* Capa oscura con pseudoelemento ::after para mejorar contraste */
+.hero-ciutat::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(16, 9, 31, 0.55);
+  z-index: 2;
+}
+
+.hero-contingut {
+  position: relative;
+  z-index: 3;
+  max-width: 780px;
+  text-align: center;
+}
+
+.etiqueta-superior {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: #ffb347;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.linia-etiqueta {
+  display: inline-block;
+  width: 24px;
+  height: 1px;
+  background-color: #ffb347;
+}
+
+.hero-contingut h1 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
+.hero-contingut h1 span {
+  color: #ff4fd8;
+}
+
+.hero-descripcio {
+  max-width: 580px;
+  margin-top: 0;
+  margin-bottom: 28px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #fff7ff;
+  font-size: 17px;
+}
+
+.hero-accions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* Botones principales y boton rosa de monuments.html */
+.boto-principal,
+.boto-targeta,
+.boton-rosa,
+.boton {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 999px;
+  background-color: #ff4fd8;
+  color: #16091f;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.boto-principal:hover,
+.boto-targeta:hover,
+.boton-rosa:hover,
+.boton:hover {
+  background-color: #ffb347;
+  color: #16091f;
+}
+
+/* Secciones y cuadricula de 4 tarjetas en la Home */
+.seccio-guia,
+.seccio-video {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+.seccio-video {
+  border-top: 1px solid rgba(255, 247, 255, 0.17);
+}
+
+.capcalera-seccio {
+  margin-bottom: 32px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 247, 255, 0.17);
+}
+
+.capcalera-seccio h2 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.graella-targetes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.targeta-seccio {
+  display: flex;
+  flex-direction: column;
+  width: 23.5%;
+  background-color: #1a1030;
+  border: 1px solid rgba(255, 247, 255, 0.17);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.targeta-imatge-enllac {
+  display: block;
+  overflow: hidden;
+}
+
+.targeta-imatge-enllac img {
+  width: 100%;
+  height: 180px;
+}
+
+.targeta-cos {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.targeta-cos h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.targeta-cos p {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #c1a9d0;
+  font-size: 14px;
+}
+
+/* Contenedor del video */
+.marc-video {
+  width: 100%;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  border: 1px solid rgba(255, 247, 255, 0.17);
+  border-radius: 14px;
+  background-color: #1a1030;
+  overflow: hidden;
+}
+
+.marc-video iframe,
+.marc-video video {
+  width: 100%;
+  height: 480px;
+  border: 0;
+}
+
+/* BLOQUE 4: Estilos de restaurantes.html, monuments.html, hoteles.html y transporte */
+
+/* Cuadricula de tarjetas de restaurantes en restaurantes.html */
+.contenedor1restaurantes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 24px;
+  width: 90%;
+  max-width: 1240px;
+  margin-top: 40px;
+  margin-bottom: 64px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contenedorrest {
+  width: 31.5%;
+  padding: 18px;
+  background-color: #1a1030;
+  border: 1px solid rgba(255, 247, 255, 0.17);
+  border-radius: 14px;
+}
+
+.contenedorrest:hover {
+  border-color: #ff4fd8;
+}
+
+.restimg {
+  width: 100%;
+  height: 210px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 247, 255, 0.17);
+}
+
+.contenedorrest > p {
+  margin-bottom: 0;
+  color: #ffb347;
+  font-family: 'DM Mono', monospace;
+  font-size: 13px;
+}
+
+/* Portada y encabezados de seccion en monuments.html */
+.portada-seccion {
+  padding-top: 56px;
+  padding-bottom: 48px;
+  background-color: #1a1030;
+  border-bottom: 1px solid rgba(255, 247, 255, 0.17);
+}
+
+.portada-seccion > div {
+  width: 90%;
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #1a1030;
+}
+
+.portada-seccion h1 {
+  margin-top: 8px;
+  margin-bottom: 12px;
+  font-size: 44px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #fff7ff;
+}
+
+.portada-seccion p {
+  margin: 0;
+  color: #c1a9d0;
+  font-size: 16px;
+}
+
+.texto-introductorio,
+.numero-monumento {
+  display: inline-block;
+  color: #ffb347;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.contenedor-seccion {
+  width: 90%;
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 56px;
+  padding-bottom: 64px;
+}
+
+.encabezado-seccion {
+  margin-bottom: 32px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 247, 255, 0.17);
+}
+
+.encabezado-seccion h2 {
+  margin-top: 8px;
+  margin-bottom: 0;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+/* Filas alternadas en zig-zag para los monumentos */
+.fila-monumento {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 32px;
+  padding: 24px;
+  background-color: #1a1030;
+  border: 1px solid rgba(255, 247, 255, 0.17);
+  border-radius: 14px;
+}
+
+.fila-monumento:hover {
+  border-color: #ff4fd8;
+}
+
+.fila-monumento.orden-invertido {
+  flex-direction: row-reverse;
+}
+
+.imagen-monumento {
+  width: 46%;
+  background-color: #1a1030;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.imagen-monumento img {
+  width: 100%;
+  height: 270px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 247, 255, 0.17);
+}
+
+.imagen-monumento img:hover {
+  border-color: #ffb347;
+}
+
+.informacion-monumento {
+  width: 51%;
+  background-color: #1a1030;
+}
+
+.informacion-monumento h2 {
+  margin-top: 8px;
+  margin-bottom: 12px;
+  font-size: 28px;
+  font-weight: 800;
+  color: #fff7ff;
+}
+
+.informacion-monumento p {
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: #c1a9d0;
+  font-size: 15px;
+}
+
+.ubicacion-monumento {
+  color: #fff7ff;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+}
+
+/* Titulares, textos e imagenes compartidos en hoteles.html y mapa_transport.html */
+h1.titulo1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  color: #fff7ff;
+}
+
+h2.titulo2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #fff7ff;
+}
+
+h3.titulo3 {
+  margin-top: 14px;
+  margin-bottom: 8px;
+  color: #ffb347;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+p.texthotels,
+p.texttransport {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #c1a9d0;
+  font-size: 15px;
+}
+
+img.imagen {
+  width: 100%;
+  height: 240px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 247, 255, 0.17);
+}
+
+/* Barra lateral de filtros y columna de hoteles en hoteles.html */
+header + main > aside {
+  position: sticky;
+  top: 24px;
+  float: left;
+  width: 260px;
+  margin-top: 36px;
+  margin-bottom: 64px;
+  margin-left: 36px;
+  padding: 20px;
+  border: 1px solid rgba(255, 247, 255, 0.17);
+  border-radius: 14px;
+  background-color: #1a1030;
+}
+
+header + main > aside > p.texthotels {
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 8px;
+  background-color: #10091f;
+}
+
+header + main > aside > p.texthotels:hover {
+  color: #16091f;
+  background-color: #ffb347;
+}
+
+header + main > aside + section {
+  width: auto;
+  margin-top: 36px;
+  margin-bottom: 64px;
+  margin-left: 320px;
+  margin-right: 36px;
+}
+
+.contenedor1hotels,
+.contenedor2hotels,
+.contenedor3hotels {
+  width: 100%;
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 1px solid rgba(255, 247, 255, 0.17);
+  border-radius: 14px;
+  background-color: #1a1030;
+}
+
+.contenedor3hotels {
+  margin-bottom: 0;
+}
+
+/* Secciones, tarjetas y mapa de mapa_transport.html */
+section.portadatransport {
+  padding-top: 56px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255, 247, 255, 0.17);
+  background-color: #1a1030;
+}
+
+section.portadatransport > div.contenedor2transport {
+  background-color: #1a1030;
+}
+
+section.introducciontransport,
+section.transportes,
+section.seccionmapa,
+section.consejotransport {
+  padding-top: 48px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid rgba(255, 247, 255, 0.17);
+}
+
+section.consejotransport {
+  border-bottom: 0;
+}
+
+section.transportes > h2.titulo2 {
+  width: 90%;
+  max-width: 1240px;
+  margin-bottom: 24px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+div.contenedor2transport,
+div.contenedor3transport,
+div.contenedor5transport,
+div.contenedor6transport,
+div.contenedor7transport {
+  width: 90%;
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+div.contenedor4transport {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 24px;
+  width: 90%;
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+div.tarjetatransport {
+  display: flex;
+  flex-direction: column;
+  width: 31.5%;
+  background-color: #1a1030;
+  border: 1px solid rgba(255, 247, 255, 0.17);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+div.tarjetatransport > img.imagen {
+  margin-bottom: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+div.contenidotransport {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background-color: #1a1030;
+}
+
+a.enlacetransport {
+  color: #ffb347;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  text-decoration: underline;
+}
+
+div.mapa {
+  margin-top: 20px;
+  border: 1px solid rgba(255, 247, 255, 0.17);
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #1a1030;
+}
+
+div.mapa iframe {
+  width: 100%;
+  height: 400px;
+}
+
+/*Pie de pagina comun*/
+
+.peu-pagina,
+footer.pie {
+  clear: both;
+  padding-top: 36px;
+  padding-bottom: 24px;
+  border-top: 1px solid rgba(255, 247, 255, 0.17);
+  background-color: #0a0612;
+  color: #fff7ff;
+}
+
+.pie-pagina .pie-pagina {
+  padding-top: 0;
+  padding-bottom: 0;
+  border-top: 0;
+  background-color: transparent;
+}
+
+footer.pie > div.contenedor7transport {
+  background-color: #0a0612;
+}
+
+.derechos-autor {
+  margin-top: 12px;
+  margin-bottom: 0;
+  color: #c1a9d0;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+}
+
+.peu-superior {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(255, 247, 255, 0.17);
+}
+
+.peu-marca {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+.peu-marca span {
+  color: #ff4fd8;
+}
+
+.peu-superior p {
+  margin: 0;
+  color: #c1a9d0;
+  font-size: 13px;
+}
+
+.tornar-adalt {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.peu-graella {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 28px;
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+.peu-graella > div {
+  width: 30%;
+}
+
+.peu-etiqueta {
+  display: block;
+  margin-bottom: 10px;
+  color: #ffb347;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+
+.peu-graella ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.peu-graella li {
+  margin-bottom: 6px;
+}
+
+.peu-graella p,
+.peu-graella a {
+  color: #c1a9d0;
+  font-size: 13px;
+}
+
+.peu-inferior {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 247, 255, 0.17);
+  color: #c1a9d0;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+}
+
+.peu-inferior b {
+  color: #ff4fd8;
+}
+
+/* Diseno responsive con Media Queries (Tableta y Movil)*/
+
+/* Ajustes para pantallas de hasta 1024px */
+@media (max-width: 1024px) {
+  .hero-contingut h1 {
+    font-size: 48px;
+  }
+
+  .targeta-seccio,
+  .contenedorrest,
+  div.tarjetatransport {
+    width: 48%;
+  }
+
+  .marc-video iframe,
+  .marc-video video {
+    height: 360px;
+  }
+}
+
+/* Ajustes para pantallas de movil hasta 760px */
+@media (max-width: 760px) {
+  .capcalera-interior,
+  .encabezado-principal,
+  .contenedor1transport {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu-principal ul,
+  .main-nav,
+  .menu,
+  header nav {
+    gap: 12px;
+  }
+
+  .hero-ciutat {
+    min-height: 440px;
+    padding-top: 56px;
+    padding-bottom: 56px;
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .hero-contingut h1 {
+    font-size: 36px;
+  }
+
+  .hero-descripcio {
+    font-size: 15px;
+  }
+
+  .portada-seccion h1 {
+    font-size: 32px;
+  }
+
+  .fila-monumento,
+  .fila-monumento.orden-invertido {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .imagen-monumento,
+  .informacion-monumento {
+    width: 100%;
+  }
+
+  header + main > aside {
+    position: static;
+    float: none;
+    width: 90%;
+    margin-top: 24px;
+    margin-bottom: 24px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  header + main > aside + section {
+    width: 90%;
+    margin-top: 0;
+    margin-bottom: 48px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .targeta-seccio,
+  .contenedorrest,
+  div.tarjetatransport,
+  .peu-graella > div {
+    width: 100%;
+  }
+
+  .marc-video iframe,
+  .marc-video video {
+    height: 240px;
+  }
+}

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cronos Festival — Guia de la Ciutat</title>
+
+  <!-- Tipografies de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Únic arxiu CSS global del projecte -->
+  <link rel="stylesheet" href="./html/estilos/estils_globals.css">
+</head>
+<body id="top">
+  <!-- Avís superior -->
+  <div class="barra-avis">
+    <div class="contenidor barra-avis-interior">
+      <span class="punt-actiu" aria-hidden="true"></span>
+      <span>Cronos Festival · Guia per a assistents a L'Hospitalet i Barcelona</span>
+    </div>
+  </div>
+
+  <!-- Capçalera i menú principal igual a tot el web -->
+  <header class="capcalera-principal">
+    <div class="contenidor capcalera-interior">
+      <a href="index.html" class="marca-lloc">
+        <span class="marca-sigla">CF</span>
+        <span class="marca-text">
+          CRONOS CITY
+          <small>GUIA DEL FESTIVAL</small>
+        </span>
+      </a>
+
+      <nav class="menu-principal" aria-label="Menú principal">
+        <ul>
+          <li><a href="./html/paginas/index.html" class="actiu">Inici</a></li>
+          <li><a href="./html/paginas/monuments.html">Patrimoni</a></li>
+          <li><a href="./html/paginas/restaurantes.html">Restaurants</a></li>
+          <li><a href="./html/paginas/hoteles.html">Hotels</a></li>
+          <li><a href="./html/paginas/mapa_transport.html">Transport</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Benvinguda a la ciutat -->
+    <section class="hero-ciutat">
+      <img src="./html/img/img_monuments/monuments-hero.jpg" alt="Vista de la ciutat del festival" class="hero-imatge-fons">
+      <div class="hero-contingut">
+        <p class="etiqueta-superior">
+          <span class="linia-etiqueta" aria-hidden="true"></span>
+          Benvinguts a la ciutat
+        </p>
+        <h1>Cronos Festival <span>a la ciutat</span></h1>
+        <p class="hero-descripcio">
+          Tot el que necessites per gaudir de la ciutat durant el festival: on visitar, on menjar,
+          on allotjar-te i com moure't.
+        </p>
+        <div class="hero-accions">
+          <a href="#seccions-guia" class="boto-principal">Veure seccions &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 seccions principals en targetes -->
+    <section id="seccions-guia" class="seccio-guia">
+      <div class="contenidor">
+        <div class="capcalera-seccio">
+          <p class="etiqueta-superior">
+            <span class="linia-etiqueta" aria-hidden="true"></span>
+            Guia turística
+          </p>
+          <h2>Seccions de la ciutat</h2>
+        </div>
+
+        <div class="graella-targetes">
+          <article class="targeta-seccio">
+            <a href="./html/paginas/monuments.html" class="targeta-imatge-enllac">
+              <img src="./html/img/img_monuments/sagradafamilia.jpg" alt="Monuments i patrimoni">
+            </a>
+            <div class="targeta-cos">
+              <h3>Patrimoni</h3>
+              <p>Els 5 llocs més emblemàtics per visitar durant el dia.</p>
+              <a href="./html/paginas/monuments.html" class="boto-targeta">Explorar &rarr;</a>
+            </div>
+          </article>
+
+          <article class="targeta-seccio">
+            <a href="./html/paginas/restaurantes.html" class="targeta-imatge-enllac">
+              <img src="./html/img/restaurantes/rest1.jpg" alt="Restaurants i tapes">
+            </a>
+            <div class="targeta-cos">
+              <h3>Restaurants</h3>
+              <p>9 opcions de restaurants, tapes i locals per menjar i fer un glop.</p>
+              <a href="./html/paginas/restaurantes.html" class="boto-targeta">Explorar &rarr;</a>
+            </div>
+          </article>
+
+          <article class="targeta-seccio">
+            <a href="./html/paginas/hoteles.html" class="targeta-imatge-enllac">
+              <img src="./html/img/img_hotel/hotel1.jpg" alt="Hotels i allotjament">
+            </a>
+            <div class="targeta-cos">
+              <h3>Allotjament</h3>
+              <p>Hotels i llocs on dormir a prop per descansar bé.</p>
+              <a href="./html/paginas/hoteles.html" class="boto-targeta">Explorar &rarr;</a>
+            </div>
+          </article>
+
+          <article class="targeta-seccio">
+            <a href="./html/paginas/mapa_transport.html" class="targeta-imatge-enllac">
+              <img src="./html/img/img_mapa_transporte/metro.jpg" alt="Mapa i transport">
+            </a>
+            <div class="targeta-cos">
+              <h3>Transport i Mapa</h3>
+              <p>Mapa, horaris de transport i informació per arribar al festival.</p>
+              <a href="./html/paginas/mapa_transport.html" class="boto-targeta">Explorar &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vídeo promocional de YouTube -->
+    <section class="seccio-video">
+      <div class="contenidor">
+        <div class="capcalera-seccio">
+          <p class="etiqueta-superior">
+            <span class="linia-etiqueta" aria-hidden="true"></span>
+            Vídeo promocional
+          </p>
+          <h2>Ambient del festival</h2>
+        </div>
+
+        <div class="marc-video">
+         <video controls width="100%">
+          <source src="/html/video/cronosfestival.mp4" type="video/mp4">
+             El teu navegador no suporta el vídeo en format MP4.
+        </video>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Peu de pàgina -->
+  <footer class="peu-pagina">
+    <div class="contenidor">
+      <div class="peu-superior">
+        <a href="index.html" class="peu-marca">CRONOS<span>.</span>CITY</a>
+        <p>Guia de la ciutat · ASIX-DAW PJ3 (A11a)</p>
+        <a href="#top" class="tornar-adalt">TORNAR A DALT &uarr;</a>
+      </div>
+
+      <div class="peu-graella">
+        <div>
+          <span class="peu-etiqueta">CIUTAT</span>
+          <p>L'Hospitalet i Barcelona · Cronos Festival</p>
+        </div>
+        <div>
+          <span class="peu-etiqueta">PÀGINES</span>
+          <ul>
+            <li><a href="paginas/monuments.html">Patrimoni</a></li>
+            <li><a href="paginas/restaurantes.html">Restaurants</a></li>
+            <li><a href="paginas/hoteles.html">Allotjament</a></li>
+            <li><a href="paginas/mapa_transport.html">Transport i Mapa</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="peu-etiqueta">PROJECTE</span>
+          <p>Web estàtica amb un sol CSS i validació W3C.</p>
+        </div>
+      </div>
+
+      <div class="peu-inferior">
+        <span>La ciutat acull el festival</span>
+        <span>CSS únic · <b>estils_globals.css</b></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
